@@ -1,6 +1,6 @@
 # Enhanced Subgraph Learning in 2-FWL GNNs via Local Connectivity, Spectral, and Distance Encodings
 
-This repo contains the code for the manuscript "Enhanced Subgraph Learning in 2-FWL GNNs via Local Connectivity, Spectral, and Distance Encodings" 
+This repo contains the code for the paper "Enhanced Subgraph Learning in 2-FWL GNNs via Local Connectivity, Spectral, and Distance Encodings" KDD2025
 
 ## Core Contributions
 
