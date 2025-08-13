@@ -1,0 +1,19 @@
+dataset:
+  inmemory_transform:
+    SPD: {}
+model:
+  name: ppgn_brec
+  node_encoder: null
+  edge_encoder: null
+  loop_encoder: null
+  pair_encoder: identity
+  hidden_dim: 32
+  num_layers: 5
+  mlp_depth: 1
+  pooling: avg
+  drop_prob: 0.0
+  jk_mode: last
+  task_type: graph_classification
+  num_tasks: 1
+  norm_type: batch
+  act_type: relu
